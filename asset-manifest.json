@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mis-task-list/static/css/main.536b5b45.css",
+    "main.js": "/mis-task-list/static/js/main.08c59c04.js",
+    "index.html": "/mis-task-list/index.html",
+    "main.536b5b45.css.map": "/mis-task-list/static/css/main.536b5b45.css.map",
+    "main.08c59c04.js.map": "/mis-task-list/static/js/main.08c59c04.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.536b5b45.css",
+    "static/js/main.08c59c04.js"
+  ]
+}
